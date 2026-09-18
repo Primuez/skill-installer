@@ -3,7 +3,7 @@
 # 🛡️ Skill Installer
 ### The Intelligent, Security-First Package Manager for AI Agent Skills
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: Proprietary / Non-Commercial](https://img.shields.io/badge/License-Non--Commercial-red.svg)](LICENSE)
 [![Security: NVIDIA SkillSpector](https://img.shields.io/badge/Security-NVIDIA_SkillSpector-76B900.svg)](https://github.com/NVIDIA/skillspector)
 [![Agent Ready](https://img.shields.io/badge/Agents-Hermes_|_Claude_|_Antigravity-8A2BE2.svg)](#supported-runtimes)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)

@@ -1,21 +1,29 @@
-MIT License
+PROPRIETARY & NON-COMMERCIAL SOURCE-AVAILABLE LICENSE
 
-Copyright (c) 2026 Rahul Kasturiya (Primuez)
+Copyright (c) 2026 Rahul Kasturiya (Primuez). All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This software, including all related source code, algorithms, architecture designs, 
+and documentation ("the Software"), is the exclusive intellectual property of Rahul Kasturiya (Primuez).
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is granted to individuals to view, inspect, and execute the Software solely for 
+personal, educational, and non-commercial evaluation purposes, subject to the following conditions:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. STRICT PROHIBITION OF COMMERCIAL USE:
+   No individual, organization, business, corporation, or entity may sell, monetize, sublicense, 
+   host as a paid service, bundle into commercial products, or otherwise profit from the Software 
+   or any derivative thereof without prior explicit written authorization from Rahul Kasturiya.
+
+2. RETENTION OF IP & MANDATORY ATTRIBUTION:
+   The above copyright notice, original authorship, and this license agreement must remain 
+   prominently displayed in all copies, forks, or substantial portions of the Software.
+
+3. NO DERIVATIVE RE-LICENSING OR PATENT CLAIMS:
+   No party may re-license under permissive terms (e.g. MIT/Apache), patent, or claim copyright 
+   or intellectual property over any part of this software, its 3-stage validation architecture, 
+   or its implementations.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, 
+AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, 
+DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, 
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

@@ -4,7 +4,7 @@ title: Skill Installer
 description: Intelligent, security-first package manager for AI Agent Skills. Evaluates functional need, executes NVIDIA SkillSpector security inspection, installs safely, and routes backups to GitHub or cloud storage.
 author: Rahul Kasturiya (Primuez)
 layer: meta
-license: MIT
+license: Proprietary / Non-Commercial
 version: 2.0.0
 ---
 
