@@ -92,6 +92,8 @@ Agents suffer from context degradation when flooded with overlapping or redundan
 - **Redundancy Analysis:** Scans the active agent's skill library for functional overlap:
   - If 2+ existing skills already cover 80%+ of the capability (e.g. requesting `duckduckgo-search` when `n8n-search` + `deep-research` already exist), installation is skipped with an explanatory rationale.
   - If the skill provides a genuine architectural upgrade or fills an unaddressed domain gap, it passes to Stage 2.
+- **The "Bag of Repo" Extraction Heuristic (60/40 Gold-Mine Rule):**
+  When evaluating bundled skill repositories containing multiple tools, never apply an all-or-nothing binary filter. Even if 60% of the repository is redundant with native agent tools (e.g., standard coding/testing/scaffolding), do not discard the entire repo. Decompose the repository into its individual modules, isolate the 40% "gold mine" (unique sentiment scrapers, diff algorithms, parity calculators, trademark sweeps), and install ONLY the additive modules while discarding the rest.
 
 ### Stage 2: Security Inspection Gate & Inspector Discovery Hierarchy
 
@@ -139,3 +141,4 @@ Once verified safe, the skill is installed into the agent's active skills direct
 2. **Review Precedes Download:** Never bypass Stage 1. Redundant skills bloat prompts and degrade reasoning benchmarks.
 3. **No Unprompted Extras:** Only install what is explicitly requested — never wander across remote repositories downloading arbitrary optional bundles.
 4. **Interactive Command Bypass:** When invoking external package runners (e.g. `npx skills add`), always supply `-y` to prevent headless agent terminals from hanging on interactive prompts.
+5. **Fail-Closed Auto-Approval:** Pre-install scanning (Stage 2) is never replaced by runtime approval. As an additional layer, any `auto` approval mode must fail closed: if the approval model is undecided, the scan result is ambiguous, or no human can respond, deny/quarantine the install instead of proceeding. Silence, timeout, or an unavailable approver is a denial, never consent. (Adopted 2026-12-30, inspired by MS-Agent v1.7.1's fail-closed `auto` approvals — kept as a runtime backstop, not a substitute for static scanning.)
